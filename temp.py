@@ -1,0 +1,13 @@
+import torch
+x=torch.randn(2, 3)
+y=torch.unsqueeze(x,0)
+m=x.unsqueeze(0).expand(3,-1, -1)
+print(x)
+print(y)
+print(m)
+m0=m.mean(dim=0)
+m1=m.mean(dim=1)
+m2=m.mean(dim=2)
+print(m1)
+print(m0)
+print(m2)
